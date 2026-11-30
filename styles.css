@@ -11,15 +11,15 @@
 
 body {
     font-family: Georgia, "Aptos Serif", serif;
-    background-color: #E8EFE7;
-    color: #385348;
+    background-color: #F5EDE2;
+    color: #49364F;
     margin: 0;
     padding: 0 20px 40px 20px;
 }
 
 /* the menu at the top of every page */
 nav {
-    background-color: #E8EFE7;
+    background-color: #F5EDE2;
     padding: 14px;
     text-align: center;
 }
@@ -44,7 +44,7 @@ nav a {
 }
 
 h1 {
-    color: #385348;
+    color: #49364F;
     text-align: center;
     font-size: 40px;
 }
@@ -75,8 +75,8 @@ img {
 }
 /* BANNER */
 .blk-banner {
-    background-color: #E8EFE7;   /* change to your brand color */
-    color: #385348;
+    background-color: #49364F;   /* change to your brand color */
+    color: #F5EDE2;
     text-align: center;
     padding: 60px 20px;
     border-radius: 12px;
@@ -87,8 +87,8 @@ img {
 .blk-banner p { font-size: 20px; margin: 0 auto 24px auto; }
 .blk-button {
     display: inline-block;
-    background-color: white;
-    color: #E8EFE7;              /* same brand color */
+    background-color: #49364F;
+    color: #F5EDE2;              /* same brand color */
     padding: 12px 24px;
     border-radius: 8px;
     font-weight: bold;

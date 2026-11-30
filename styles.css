@@ -11,8 +11,8 @@
 
 body {
     font-family: Georgia, "Aptos Serif", serif;
-    background-color: #F5EDE2;
-    color: #385348;
+    background-color: #385348;
+    color: #E8EFE7;
     margin: 0;
     padding: 0 20px 40px 20px;
 }
@@ -75,8 +75,8 @@ img {
 }
 /* BANNER */
 .blk-banner {
-    background-color: #385348;   /* change to your brand color */
-    color: #F5EDE2;
+    background-color: #E8EFE7;   /* change to your brand color */
+    color: #385348;
     text-align: center;
     padding: 60px 20px;
     border-radius: 12px;
@@ -87,8 +87,8 @@ img {
 .blk-banner p { font-size: 20px; margin: 0 auto 24px auto; }
 .blk-button {
     display: inline-block;
-    background-color: #385348;
-    color: #F5EDE2;              /* same brand color */
+    background-color: #E8EFE7;
+    color: #385348;              /* same brand color */
     padding: 12px 24px;
     border-radius: 8px;
     font-weight: bold;

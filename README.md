@@ -1,15 +1,13 @@
 # BMIS 235 · HTML-4 · Links + CSS: Your Own Site
 
-**Name:** YOUR NAME
-**GU username:** YOUR-GU-USERNAME
+# HTML-4: Study Abroad 2026
+**By:** Riley Burge (rburge06)
+**Live site:** https://rburge06.github.io/bmis235-html-4/
 
-My live page: https://YOUR-GITHUB-USERNAME.github.io/bmis235-html-4/
+## My path
+Path 1 · By hand, and why I picked it. - I picked path 1 by hand becuase I wanted to learn more of the foundations and basics of html. I recognized that during our HTML-3 assignment, when using AI I had a hard time understanding the code it was giving me and how to make it work the way I had in mind. I knew this would be challenging to handle for a whole project, so I decided to go path 1 to improve my knowledge and communication of html.
 
-Instructions: https://gu-27.github.io/html-module/html-3.html
-
-## What's in this folder
-
-- `index.html` — your home page (keep this name)
-- `page1.html`, `page2.html`, `page3.html` — rename these to your own page names
-- `styles.css` — your brand: one file that styles every page linked to it
-- `img/` — your menu images (replace these with the ones you make in Excel)
+## By hand vs by AI
+**I made:** I made all of my pages, uploaded all of my own images, linked resources I made or found on my own, and I implemented the header block, contact box at the bottom of the home page, and I created the FAQ section in my florence page.
+**AI made:** Nothing for HTML-4 but it created my interactive map on my home page for HTML-3 and that carried over. 
+**I checked it by:** I went through the website and clicked on all the links making sure they were working and bringing you to the right place. 
